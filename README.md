@@ -1,16 +1,38 @@
+<div align="center">
+
 # 琉璃海湾 · Glasswater Cove
 
-驾驶小渔船，观察水层与鱼群，等待一张好网。
+**驾驶小渔船，观察水层与鱼群，等待一张好网。**
 
-轻休闲离线 Canvas H5 捕鱼小游戏，支持普通浏览器和小红书小工具两种构建。**90 秒出海、一次一张网、20 种可捕生物、52 枚收藏徽章**，没有后端或运行时网络依赖。
+轻休闲离线 Canvas H5 捕鱼小游戏 · 普通浏览器 + 小红书小工具双构建
 
-[快速开始](#快速开始) · [下载 v0.4.1](https://github.com/zhuxian518/glasswater-cove/releases/tag/v0.4.1) · [文档索引](docs/README.md) · [更新日志](CHANGELOG.md) · [开发指南](CONTRIBUTING.md)
+[![Version](https://img.shields.io/badge/version-v0.4.1--pre-185FA5)](https://github.com/zhuxian518/glasswater-cove/releases/tag/v0.4.1)
+[![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-lightgrey)](LICENSE)
+[![徽章](https://img.shields.io/badge/收藏徽章-52枚-2E8B8B)]
+
+[快速开始](#快速开始) · [当前版本](#当前版本) · [验证和打包](#验证和打包) · [工程和文档](#工程和文档)
+
+</div>
+
+**90 秒出海、一次一张网、20 种可捕生物、52 枚收藏徽章**，没有后端或运行时网络依赖。
+
+## 目录
+
+- [当前版本](#当前版本)
+- [快速开始](#快速开始)
+- [验证和打包](#验证和打包)
+- [工程和文档](#工程和文档)
+- [维护与授权](#维护与授权)
+- [License](#license)
 
 ## 当前版本
 
 **v0.4.1 · 可玩预览版**。玩法、画面、声音、存档和容器适配已实现；平台模拟器、Android / iOS 扫码及真实 SDK 仍待验收，GitHub Release 标记为预发布。没有已通过小红书审核或全机型验证的声明。
 
-<p align="center"><img src="docs/previews/creatures-v0.4.png" width="340" alt="二十种生物图鉴实际界面"> <img src="docs/previews/ray-badge-v0.4.png" width="540" alt="蓝点鳐鱼徽章实际详情界面"></p>
+<p align="center">
+  <img src="docs/previews/creatures-v0.4.png" width="340" alt="二十种生物图鉴实际界面">
+  <img src="docs/previews/ray-badge-v0.4.png" width="540" alt="蓝点鳐鱼徽章实际详情界面">
+</p>
 <p align="center"><em>实际浏览器截图；图鉴、徽章预览不代表已解锁全部内容。</em></p>
 
 | 体验 | 当前内容 |
@@ -27,6 +49,12 @@
 已实现数量以配置和[当前产品规格](docs/CURRENT_PRODUCT.md)为准。早期PRD、美术稿和120枚徽章内容库保留为设计背景，不能当作完成清单。
 
 ## 快速开始
+
+### 下载即玩
+
+在 [Releases v0.4.1](https://github.com/zhuxian518/glasswater-cove/releases/tag/v0.4.1) 下载 `glasswater-cove-v0.4.1-browser.zip`，解压后打开 `index.html`。
+
+### 从源码运行
 
 开发需要 **Node.js 22+、npm、Git**。
 
@@ -107,6 +135,8 @@ docs/           产品、架构、美术、研究、实施和发布记录
 | [发布流程](docs/release/RELEASING.md) / [v0.4.1记录](docs/release/v0.4.1.md) | 两种构建、校验、归档与待测项 |
 | [素材登记](docs/assets-register.md) / [第三方声明](THIRD_PARTY_NOTICES.md) | 生成素材、程序绘制、依赖和官方工具 |
 | [安全与数据说明](SECURITY.md) | 本机存储、主动分享、问题报告 |
+| [更新日志](CHANGELOG.md) | 版本变更 |
+| [产品案例](docs/product/README.md) | AI协作整理的需求取舍、指标方案与可编辑流程图 |
 
 ## 维护与授权
 
@@ -114,6 +144,8 @@ docs/           产品、架构、美术、研究、实施和发布记录
 
 普通问题和建议可通过 [Issues](https://github.com/zhuxian518/glasswater-cove/issues) 提交。当前未启用GitHub Actions，工作流以示例保存在发布文档目录，不显示未经执行的CI徽章。
 
-## 产品案例与本人实践
-
 [案例导航](docs/product/README.md)：AI协作整理的需求取舍、指标方案与可编辑流程图；练习待本人完成，目标及空表不代表结果。
+
+## License
+
+All Rights Reserved。详见 [LICENSE](LICENSE)。
